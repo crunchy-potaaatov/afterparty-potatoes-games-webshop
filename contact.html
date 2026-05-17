@@ -1,0 +1,180 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+    <link rel="stylesheet" href="./assets/style.css">
+    <script src="./assets/js/contact.js" defer></script>
+  </head>
+
+  <body>
+
+    <header>
+      <nav class="navbar">
+        <a href="./index.html" class="logo">
+          <img src="./assets/images/logo.png" alt="Afterparty Potatoes Games logo">
+        </a>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-button">☰</label>
+
+        <div class="nav-menu">
+          <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About Us</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+
+        <a href="./buy.html" class="buy-button">Buy Now!</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact-page">
+        <h1>Contact Us</h1>
+
+        <p class="contact-intro">
+          If you have questions about our game, your order, licensing,
+          privacy or technical issues, you can contact us using the
+          information below or send us a message through the contact form.
+        </p>
+
+        <div class="contact-info-grid">
+          <div class="contact-card">
+            <h2>Legal, Privacy & License</h2>
+
+            <p>
+              For questions related to the Privacy Policy, License Agreement,
+              legal documents or user rights, please contact:
+            </p>
+
+            <a href="mailto:support@afterpartypotatoesgames.com">
+              support@afterpartypotatoesgames.com
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <h2>Game Support & Bug Reports</h2>
+
+            <p>
+              For questions about the game, technical problems, bugs,
+              installation issues or gameplay feedback, please contact:
+            </p>
+
+            <a href="mailto:help@afterpartypotatoesgames.com">
+              help@afterpartypotatoesgames.com
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h2>Contact Form</h2>
+
+          <p class="mock-note">
+            This form is mocked. No real message will be sent.
+          </p>
+
+          <p id="contact-message" class="contact-message hidden" aria-live="polite">
+            Your message has been sent successfully. This is a mock form,
+            so no real email was delivered.
+          </p>
+
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="topic">Topic</label>
+
+              <select id="topic" name="topic" required>
+                <option value="">Please select a topic</option>
+                <option value="privacy">Privacy Policy</option>
+                <option value="license">License Agreement</option>
+                <option value="order">Order or Purchase</option>
+                <option value="bug">Bug Report</option>
+                <option value="technical">Technical Support</option>
+                <option value="other">Other Question</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your email address</label>
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="name@example.com"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Short subject of your message"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="description">Description</label>
+
+              <textarea
+                id="description"
+                name="description"
+                rows="8"
+                placeholder="Describe your question or problem here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="checkout-button">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Copyright &copy; 2026 Afterparty Potatoes Games
+      </p>
+      
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./license.html">License</a>
+        <a href="./accessibility.html">Accessibility</a>
+        <a href="./imprint.html">Impressum</a>
+        <a href="./contact.html">Contact</a>
+      </div>
+    </footer>
+
+    <div id="cookie-banner" class="cookie-banner hidden">
+
+      <p>
+        This website uses cookies and similar technologies to improve user experience and analyze website traffic.
+        Read more in our <a href="./privacy.html#paragraph-9">Privacy Policy</a>.
+      </p>
+
+      <div class="cookie-buttons">
+
+        <button id="accept-cookies" class="cookie-button">
+          Accept
+        </button>
+
+        <button id="decline-cookies" class="cookie-button secondary-cookie">
+          Decline
+        </button>
+
+      </div>
+
+    </div>
+    <script src="./assets/js/cookies.js"></script>
+
+  </body>
+</html>

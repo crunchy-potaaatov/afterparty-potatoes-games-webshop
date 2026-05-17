@@ -1,0 +1,265 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buy Now</title>
+
+    <link rel="stylesheet" href="./assets/style.css">
+    <script src="./assets/js/buy.js" defer></script>
+  </head>
+
+  <body>
+
+    <header>
+      <nav class="navbar">
+        <a href="./index.html" class="logo">
+          <img src="./assets/images/logo.png" alt="Afterparty Potatoes Games logo">
+        </a>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-button">☰</label>
+
+        <div class="nav-menu">
+          <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About Us</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+
+          <a href="./buy.html" class="buy-button">Buy Now!</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- STEP 1 -->
+
+      <section id="account-choice" class="checkout-page">
+
+        <div class="checkout-card center-card">
+          <h1>Checkout</h1>
+
+          <p class="checkout-intro">
+            Sign in to your account or continue as a guest.
+          </p>
+
+          <div class="checkout-options">
+
+            <button id="login-option" class="checkout-button">
+              Log In
+            </button>
+
+            <button id="guest-option" class="checkout-button secondary">
+              Continue as Guest
+            </button>
+
+          </div>
+        </div>
+
+      </section>
+
+      <!-- STEP 2 -->
+
+      <section id="checkout-section" class="checkout-page hidden">
+
+        <div class="checkout-card">
+
+          <h2>Purchase Information</h2>
+
+          <form id="checkout-form">
+
+            <div class="form-grid">
+
+              <div class="form-group">
+                <label for="first-name">First Name</label>
+
+                <input
+                  type="text"
+                  id="first-name"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="last-name">Last Name</label>
+
+                <input
+                  type="text"
+                  id="last-name"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+
+                <input
+                  type="email"
+                  id="email"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="country">Country</label>
+
+                <select id="country" required>
+                  <option value="">Select Country</option>
+                  <option>Austria</option>
+                  <option>Germany</option>
+                  <option>Kazakhstan</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="edition">Game Edition</label>
+
+                <select id="edition">
+                  <option value="standard" data-price="9.99">
+                    Standard Edition - €9.99
+                  </option>
+
+                  <option value="supporter" data-price="19.99">
+                    Supporter Edition - €19.99
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="payment">
+                  Payment Method
+                </label>
+
+                <select id="payment" required>
+                  <option value="">Select Payment Method</option>
+                  <option>Credit Card</option>
+                  <option>PayPal</option>
+                  <option>Google Pay</option>
+                </select>
+              </div>
+
+            </div>
+
+            <div class="order-summary">
+
+              <h3>Order Summary</h3>
+
+              <p>
+                Product: Code It Up!
+              </p>
+
+              <p id="price">
+                Total: €9.99
+              </p>
+
+            </div>
+
+            <div class="checkbox-group">
+
+              <input
+                type="checkbox"
+                id="privacy"
+                required
+              >
+
+              <label for="privacy">
+                I agree to the
+                <a href="./privacy.html">
+                  Privacy Policy
+                </a>
+              </label>
+
+            </div>
+
+            <div class="checkbox-group">
+
+              <input
+                type="checkbox"
+                id="license"
+                required
+              >
+
+              <label for="license">
+                I accept the
+                <a href="./license.html">
+                  License Agreement
+                </a>
+              </label>
+
+            </div>
+
+            <button type="submit" class="checkout-button">
+              Complete Purchase
+            </button>
+
+          </form>
+
+        </div>
+
+      </section>
+
+      <!-- STEP 3 -->
+
+      <section id="success-section" class="checkout-page hidden">
+
+        <div class="checkout-card center-card">
+
+          <h2>Purchase Complete</h2>
+
+          <p class="checkout-intro">
+            Thank you for your purchase!
+            This is a mock webshop project,
+            so no real payment has been processed.
+          </p>
+
+          <a href="./index.html" class="checkout-link">
+            Return to Home
+          </a>
+
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer>
+      <p>
+        Copyright &copy; 2026 Afterparty Potatoes Games
+      </p>
+
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./license.html">License</a>
+        <a href="./accessibility.html">Accessibility</a>
+        <a href="./imprint.html">Impressum</a>
+        <a href="./contact.html">Contact</a>
+      </div>
+    </footer>
+
+    <div id="cookie-banner" class="cookie-banner hidden">
+
+      <p>
+        This website uses cookies and similar technologies to improve user experience and analyze website traffic.
+        Read more in our <a href="./privacy.html#paragraph-9">Privacy Policy</a>.
+      </p>
+
+      <div class="cookie-buttons">
+
+        <button id="accept-cookies" class="cookie-button">
+          Accept
+        </button>
+
+        <button id="decline-cookies" class="cookie-button secondary-cookie">
+          Decline
+        </button>
+
+      </div>
+
+    </div>
+    <script src="./assets/js/cookies.js"></script>
+
+  </body>
+</html>

@@ -1,0 +1,137 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Download Demo</title>
+
+    <link rel="stylesheet" href="./assets/style.css">
+    <script src="./assets/js/download.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="./index.html" class="logo">
+          <img src="./assets/images/logo.png" alt="Afterparty Potatoes Games logo">
+        </a>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-button">☰</label>
+
+        <div class="nav-menu">
+          <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About Us</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+
+          <a href="./buy.html" class="buy-button">Buy Now!</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="download-page">
+        <div class="download-card">
+          <h1>Download Demo</h1>
+
+          <p class="download-intro">
+            Try Code It Up! before buying the full version. <br>
+            This is a mock download page, so no real file will be downloaded.
+          </p>
+
+          <div class="demo-info">
+            <h2>Demo includes</h2>
+
+            <ul>
+              <li>First playable level</li>
+              <li>Basic coding puzzles</li>
+              <li>Keyboard and controller support</li>
+              <li>Approximately 20 minutes of gameplay</li>
+            </ul>
+          </div>
+
+          <form id="download-form">
+            <div class="form-group">
+              <label for="platform">Choose your platform</label>
+
+              <select id="platform" required>
+                <option value="">Select platform</option>
+                <option value="windows">Windows</option>
+                <option value="macos">macOS</option>
+                <option value="linux">Linux</option>
+              </select>
+            </div>
+
+            <div class="download-summary">
+              <h3>Download information</h3>
+
+              <p id="platform-text">
+                Please select a platform.
+              </p>
+
+              <p>
+                File size: approximately 850 MB
+              </p>
+            </div>
+
+            <div class="checkbox-group">
+              <input type="checkbox" id="demo-license" required>
+
+              <label for="demo-license">
+                I accept the
+                <a href="./license.html#paragraph-4">Demo License Terms</a>.
+              </label>
+            </div>
+
+            <button type="submit" class="checkout-button">
+              Start Demo Download
+            </button>
+          </form>
+
+          <p id="download-message" class="download-message hidden" aria-live="polite">
+            Mock download started. No real file has been downloaded.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Copyright &copy; 2026 Afterparty Potatoes Games
+      </p>
+
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./license.html">License</a>
+        <a href="./accessibility.html">Accessibility</a>
+        <a href="./imprint.html">Impressum</a>
+        <a href="./contact.html">Contact</a>
+      </div>
+    </footer>
+
+    <div id="cookie-banner" class="cookie-banner hidden">
+
+      <p>
+        This website uses cookies and similar technologies to improve user experience and analyze website traffic.
+        Read more in our <a href="./privacy.html#paragraph-9">Privacy Policy</a>.
+      </p>
+
+      <div class="cookie-buttons">
+
+        <button id="accept-cookies" class="cookie-button">
+          Accept
+        </button>
+
+        <button id="decline-cookies" class="cookie-button secondary-cookie">
+          Decline
+        </button>
+
+      </div>
+
+    </div>
+    <script src="./assets/js/cookies.js"></script>
+    
+  </body>
+</html>
